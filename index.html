@@ -1,0 +1,116 @@
+@import url('https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;500;600;700;800&family=Nunito:wght@400;500;600;700;800&family=Quicksand:wght@400;500;600;700&display=swap');
+
+:root {
+  --font: 'Nunito', sans-serif;
+}
+
+body {
+  font-family: var(--font);
+}
+
+.brand h1,
+.hero h2,
+.sectiontitle,
+.card h3,
+.greeting h2 {
+  font-family: 'Baloo 2', cursive;
+}
+
+button, input, textarea, select {
+  font-family: var(--font);
+}
+
+.swatch {
+  cursor: pointer;
+  transition: .2s;
+}
+
+.swatch:hover {
+  transform: scale(1.15);
+}
+
+.swatch.selected {
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
+}
+
+.study-card {
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: 17px;
+  padding: 16px;
+  margin: 12px 0;
+}
+
+.study-card h4 {
+  margin: 0 0 7px;
+  font-family: 'Baloo 2', cursive;
+  font-size: 19px;
+}
+
+.study-card p {
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.study-link {
+  display: inline-block;
+  text-decoration: none;
+  background: var(--accent2);
+  color: var(--ink);
+  border-radius: 11px;
+  padding: 9px 12px;
+  font-size: 12px;
+  margin: 4px 3px 4px 0;
+}
+
+.study-link:hover {
+  filter: brightness(.95);
+}
+
+.journal-image {
+  width: 100%;
+  max-height: 300px;
+  object-fit: cover;
+  border-radius: 15px;
+  margin-top: 12px;
+}
+
+.photo-preview {
+  width: 100%;
+  max-height: 220px;
+  object-fit: cover;
+  border-radius: 15px;
+  margin-top: 10px;
+  display: none;
+}
+
+.favorite {
+  color: #d68b9a;
+  border: 0;
+  background: transparent;
+  font-size: 20px;
+}
+
+.study-search {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin: 12px 0;
+}
+
+.study-search input {
+  flex: 1;
+  min-width: 150px;
+  padding: 11px;
+  border: 1px solid var(--line);
+  background: var(--bg);
+  border-radius: 12px;
+}
+
+@media(max-width:600px) {
+  .study-search {
+    flex-direction: column;
+  }
+}
